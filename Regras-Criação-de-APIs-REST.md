@@ -1,0 +1,2 @@
+Link para o [livro](https://drive.google.com/file/d/1FYRyMRnSh5r4ta13HooSLJEfgUDOx_c7/view?usp=sharing).
+Fica de recomendação para quem nunca ouviu falar de REST, é a melhor referência para criação de APIs REST.
