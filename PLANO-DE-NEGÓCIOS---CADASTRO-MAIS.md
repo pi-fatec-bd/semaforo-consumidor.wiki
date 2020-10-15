@@ -4,7 +4,7 @@ O sistema do Cadastro Mais vem para solucionar o problema de crédito, tanto par
 
 O Cadastro Mais tem como foco melhorar a vida dos brasileiros, residentes no Brasil, que de alguma forma buscam, seja adquirir ou recuperar seu crédito no mercado brasileiro. 
 
-Com uma banco de dados sólido e confiável, o Cadastro Mais responde juridicamente à LEI Nº 12.414, DE 9 DE JUNHO DE 2011, que regulamenta o cadastro positivo, permitindo que sejam feitas consultas dentro dos padrões da lei e permitindo ao usuário se cadastrar ou descadastrar de acordo com sua vontade.
+Com uma banco de dados sólido e confiável, o Cadastro Mais responde juridicamente à [LEI Nº 12.414, DE 9 DE JUNHO DE 2011](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12414.htm), que regulamenta o cadastro positivo, permitindo que sejam feitas consultas dentro dos padrões da lei e permitindo ao usuário se cadastrar ou descadastrar de acordo com sua vontade.
 
 A estratégia de negócio do Cadastro Mais é de ser um produto B2B (Business to Business) que facilita a relação das empresas com seus clientes pessoas físicas - B2C (Business to Customer), ou seja, uma empresa pessoa jurídica compra o Cadastro Mais e vai ter como benefício se aproximar de clientes pessoas físicas.
 
