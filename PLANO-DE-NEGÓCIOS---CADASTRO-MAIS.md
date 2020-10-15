@@ -26,6 +26,7 @@ O Cadastro mais visa se tornar o principal produto de consulta de cadastro posit
 - Transparência;
 
 ## 1.2 - ANÁLISE SWOT
+![Análise SWOT](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/media/An%C3%A1lise%20SWOT.jpg)
 
 # 2 - Análise de Mercado
 
