@@ -1,3 +1,5 @@
+[Início](https://github.com/pi-fatec-bd/cadastro-mais/wiki/HOME)
+
 [Plano de Negócios](https://github.com/pi-fatec-bd/cadastro-mais/wiki/PLANO-DE-NEG%C3%93CIOS---CADASTRO-MAIS)
 
 [Personas](https://github.com/pi-fatec-bd/cadastro-mais/wiki/PERSONAS)
