@@ -11,6 +11,6 @@ Após abrir o projeto clique em File -> Project Structure -> SDKs e configure ig
 Com o JDK configurado e o projeto clonado tente rodar a classe Main, provavelmente demore para fazer o gradle build, que baixa todas as dependencias do build conforme configurado no arquivo build.gradle. Assim que subir a aplicação tente abrir no link http://localhost:4567/
 Com sucesso no acesso do localhost sua máquina já está configurada corretamente.
 
-Cores básicas:
-azul:#58b3f5
-amarelo: #f49a1c
+### Cores básicas:
+* azul:#58b3f5
+* amarelo: #f49a1c
