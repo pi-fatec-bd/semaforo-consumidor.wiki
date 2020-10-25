@@ -29,6 +29,52 @@ O Cadastro mais visa se tornar o principal produto de consulta de cadastro posit
 ![Análise SWOT](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/media/An%C3%A1liseSWOT.jpg)
 
 # 2 - Análise de Mercado
+## 2.1. Estudo dos clientes
+
+### 2.1.1 Público Alvo:
+
+O Cadastro mais tem afinidade com empresas do ramo de comércio de Bens e Serviços, principalmente relacionados à bens duráveis e serviços financeiros ou de aprimoramento profissional com atendimento ao público brasileiro. 
+
+No ramo de bens e serviços o Brasil tem mais de 3,2 milhões de empresas, sendo pelo menos 300 mil no mínimo com classificação de EPP (empresas de Pequeno Porte). O cliente ideal pertence à este grupo ([Data Sebrae](https://datasebrae.com.br/totaldeempresas/)).
+
+Além de ter como foco o mercado brasileiro a empresa para ser cliente do Cadastro Mais precisa atender à legislação brasileira, ter capacidade para investir pelo menos R$10.000.00 por mês no produto Cadastro Mais e precisa ter "boa reputação" digital.
+
+### 2.1.2 Comportamento dos clientes
+
+O principal comportamento esperado dos clientes do cadastro mais é um perfil arrojado que almeja o crescimento e realmente impactar positivamente a vida do brasileiro, trazendo valor para a vida dele. Outro fator importante que caracteriza o comportamento do cliente ideal do Cadastro Mais é utilizar anúncios de forma consistente para gerar tráfego para o produto dele.
+
+### 2.1.3 Área de abrangência
+
+O Cadastro Mais é focado no público brasileiro, podendo atender também empresas internacionais que queiram aumentar a relevância do seu produto no mercado interno brasileiro.
+
+## 2.2. Estudo dos Concorrentes
+
+O Cadastro Mais possui dois principais concorrentes indiretos, uma vez que no próprio ramo (birôs de crédito) ele é um produto único.
+Dentre os concorrentes indiretos temos o Google e o Facebook. Podemos destacar as vantagens e desvantagens em relação à esses concorrentes:
+
+### 2.2.1 Vantagens do Cadastro Mais
+
+- Base de dados rica para agregar inteligência ao produto Cadastro Mais.
+- Melhora a vida de quem utiliza o produto ( e consequentemente de quem o contrata).
+- A seleção dos clientes do Cadastro Mais garante a boa reputação de seus clientes.
+- Especialista/Referência na área de Birôs de Crédito.
+
+### 2.2.2 Desvantagens do Cadastro Mais
+
+- Maior quantidade de acessos.
+- Opção padrão da maioria dos anunciantes.
+- Diversas plataformas de distribuição de conteúdo.
+
+### 2.2.3 Forças em Comum
+
+- Infraestrutura própria.
+- Marca consolidada.
+
+## 2.3. Estudo dos Fornecedores
+
+### 2.3.1. Tabela de Fornecedores
+
+![Tabela de Fornecedores](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/tabela-fornecedores.png)
 
 # 3 - Plano de marketing
 
