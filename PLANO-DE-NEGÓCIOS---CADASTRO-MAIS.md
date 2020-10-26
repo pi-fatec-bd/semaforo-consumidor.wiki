@@ -76,7 +76,41 @@ Dentre os concorrentes indiretos temos o Google e o Facebook. Podemos destacar a
 
 ![Tabela de Fornecedores](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/tabela-fornecedores.png)
 
-# 3 - Plano de marketing
+# 3. Plano de Marketing
+
+## 3.1 – Descrição dos principais produtos e serviços
+
+A partir do hábito de consumo das pessoas físicas que tem cadastro no Cadastro Mais, é feito uma análise e proposto, em forma de anúncios na plataforma, sugestões de produtos e serviços, além de guias que ajudam a pessoa a ter um consumo mais consciente ou recuperar sua capacidade de adquirir crédito.
+
+## 3.2 – Preço
+
+A política de preços será dada com base em custo por click que irá variar de acordo com o score do cliente e a concorrência pela exposição do anúncio.
+
+Os preços por click vão variar de R$ 0,10 até R$ 5,00.
+
+O cliente poderá definir o valor máximo que ele deseja gastar por click e a quantidade de dinheiro que ele planeja gastar por dia.
+
+## 3.3 – Estratégias promocionais
+
+Para os 10 primeiros clientes serão fornecidos 1000 clicks gratuitos para testar a assertividade do Cadastro Mais.
+
+Além dos clicks gratuitos haverá a divulgação através de lista de e-mails, anúncios no Google e Facebook e divulgação nos postos de atendimento do Cadastro Mais. O anúncio no Facebook terá como foco o usuário do Cadastro Mais (pessoa física), enquanto o do Google terá como principal foco o cliente do Cadastro Mais.
+
+Será investido R$ 50.000,00 em anúncios para o usuário do Cadastro Mais através das redes sociais, buscando principalmente evidenciar o valor agregado que ele terá consultando o seu score através do Cadastro Mais.
+
+A mesma quantia de R$ 50.000,00 em anúncios para captar os melhores candidatos a clientes do Cadastro Mais será feita pelo Google, direcionado principalmente para empresas de médio e grande porte.
+
+Nas listas de e-mail serão aplicadas estratégias para relacionamento com os dois grupos também (usuários e clientes), afim de conseguir maior retenção. 
+
+## 3.4 – Estrutura de comercialização
+
+O cliente interessado em fazer parte do Cadastro Mais poderá se inscrever através do "Cadastro de Pessoas Jurídicas" diretamente na plataforma ou através da captação de *leads* da equipe de atendimento ao cliente.
+
+O produto chegará ao usuário final através de uma lista de e-mails onde ele se cadastra para receber semanalmente atualizações sobre seu score e através do site do Cadastro Mais, onde o usuário pode acessar a sua conta e ter muitas informações relacionadas à sua vida financeira, bem como suas dívidas e seu score.
+
+## 3.5 – Localização do negócio
+
+O Cadastro Mais é um produto de consumo exclusivamente digital e pode ser acessado através do endereço ___________.com.br.
 
 # 4 - Plano operacional
 
