@@ -172,6 +172,46 @@ O time de marketing também será responsável por optimizar os anúncios dos cl
 <a id="plano-financeiro"></a>
 # 5. Plano Financeiro
 
+## 5.1. Estimativa dos investimentos fixos
+
+![Investimento Fixo](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/investimento-fixo.png)
+
+## 5.2. Capital de giro
+
+O capital de giro do Cadastro Mais deve ser:
+
+*Custo Fixo de dois mês + Anúncios de dois meses*
+
+A justificativa para este prazo é devido ao período de retorno dos anúncios + remarketing.
+
+Com isso o Capital de giro necessário é na **quantia de: R$ 400.000,00.**
+
+## 5.3. Investimentos pré-operacionais
+
+![Pré Operacional](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pre-operacional.png)
+
+## 5.4. Investimento total (resumo)
+
+![Investiomento Total (resumo)](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/investimento-total.png)
+
+**Fonte de recursos:** Próprio - 100%
+
+## 5.5. Estimativa do faturamento mensal da empresa
+
+![Estimativa de Faturamento](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/estimativa-faturamento.png)
+
+## 5.6. Retorno sobre investimento
+
+![Retorno sobre Investimento](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/roi.png)
+
+## 5.7. Lucratividade
+
+Lucratividade = _Lucro Líquido / Receita total _
+
+Lucratividade = _12.115.000,00 / 15.250.000,00_
+
+**Lucratividade = 79% no primeiro ano.**
+
 <a id="analise-estrategica"></a>
 # 6. Análise de Cenários e Análise Estratégica
 
