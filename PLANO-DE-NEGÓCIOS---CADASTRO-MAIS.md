@@ -166,7 +166,7 @@ O time de marketing deverá ser responsável por monitorar e optimizar as campan
 O time de marketing também será responsável por optimizar os anúncios dos clientes do Cadastro Mais na plataforma do Cadastro Mais.
 
 ## 4.4. Necessidade de pessoal
-![Necessidade de pessoal]([https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pessoal.png](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pessoal.png))
+![Necessidade de pessoal](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pessoal.png)
 
 
 <a id="plano-financeiro"></a>
