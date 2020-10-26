@@ -92,11 +92,11 @@ Dentre os concorrentes indiretos temos o Google e o Facebook. Podemos destacar a
 <a id="plano-marketing"></a>
 # 3. Plano de Marketing
 
-## 3.1 – Descrição dos principais produtos e serviços
+## 3.1 Descrição dos principais produtos e serviços
 
 A partir do hábito de consumo das pessoas físicas que tem cadastro no Cadastro Mais, é feito uma análise e proposto, em forma de anúncios na plataforma, sugestões de produtos e serviços, além de guias que ajudam a pessoa a ter um consumo mais consciente ou recuperar sua capacidade de adquirir crédito.
 
-## 3.2 – Preço
+## 3.2 Preço
 
 A política de preços será dada com base em custo por click que irá variar de acordo com o score do cliente e a concorrência pela exposição do anúncio.
 
@@ -104,7 +104,7 @@ Os preços por click vão variar de R$ 0,10 até R$ 5,00.
 
 O cliente poderá definir o valor máximo que ele deseja gastar por click e a quantidade de dinheiro que ele planeja gastar por dia.
 
-## 3.3 – Estratégias promocionais
+## 3.3 Estratégias promocionais
 
 Para os 10 primeiros clientes serão fornecidos 1000 clicks gratuitos para testar a assertividade do Cadastro Mais.
 
@@ -116,43 +116,67 @@ A mesma quantia de R$ 50.000,00 em anúncios para captar os melhores candidatos 
 
 Nas listas de e-mail serão aplicadas estratégias para relacionamento com os dois grupos também (usuários e clientes), afim de conseguir maior retenção. 
 
-## 3.4 – Estrutura de comercialização
+## 3.4 Estrutura de comercialização
 
 O cliente interessado em fazer parte do Cadastro Mais poderá se inscrever através do "Cadastro de Pessoas Jurídicas" diretamente na plataforma ou através da captação de *leads* da equipe de atendimento ao cliente.
 
 O produto chegará ao usuário final através de uma lista de e-mails onde ele se cadastra para receber semanalmente atualizações sobre seu score e através do site do Cadastro Mais, onde o usuário pode acessar a sua conta e ter muitas informações relacionadas à sua vida financeira, bem como suas dívidas e seu score.
 
-## 3.5 – Localização do negócio
+## 3.5 Localização do negócio
 
 O Cadastro Mais é um produto de consumo exclusivamente digital e pode ser acessado através do endereço ___________.com.br.
 
 <a id="plano-operacional"></a>
-# 4 - Plano operacional
-## 4.1 – Layout
+# 4 Plano operacional
+## 4.1 Layout
 
-### 4.1.1 - Tela principal
+### 4.1.1 Tela principal
 ![tela-principal](https://i.makeagif.com/media/10-26-2020/md1Mcu.gif)
 
-### 4.1.2 - Cadastro Pessoa Jurídica
+### 4.1.2 Cadastro Pessoa Jurídica
 
-### 4.1.3 - E-mail
+### 4.1.3 E-mail
 
-## 4.2 – Capacidade produtiva/
+## 4.2 Capacidade produtiva/
 comercial/serviços
 
 A capacidade do Cadastro Mais será de até 10 milhões de acessos por mês com a mesma infra-estrutura.
 
+## 4.2 Capacidade produtiva/
+comercial/serviços
 
+A capacidade do Cadastro Mais será de até 10 milhões de acessos por mês com a mesma infra-estrutura. 
+
+## 4.3 Processos operacionais
+
+Serão 3 processos operacionais fundamentais para o funcionamento do Cadastro Mais:
+
+### 4.3.1.  Comercial
+
+O time comercial será encarregado em entrar em contato com os *leads* gerados através dos anúncios e por lista de prospectos de interesse do Cadastro Mais. Todas as informações deverão ser registradas no software de CRM.
+
+### 4.3.2. Técnico
+
+O time técnico deverá monitorar o funcionamento do Cadastro Mais, gerando relatórios diários de acessos e disponibilidade através das informações coletadas pela ferramenta de hospedagem.
+
+### 4.3.3. Marketing
+
+O time de marketing deverá ser responsável por monitorar e optimizar as campanhas de anúncios através das ferramentas de anúncios do Google e do Facebook e da lista de e-mails.
+
+O time de marketing também será responsável por optimizar os anúncios dos clientes do Cadastro Mais na plataforma do Cadastro Mais.
+
+## 4.4. Necessidade de pessoal
+![Necessidade de pessoal]([https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pessoal.png](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/pessoal.png))
 
 
 <a id="plano-financeiro"></a>
-# 5 - Plano Financeiro
+# 5. Plano Financeiro
 
 <a id="analise-estrategica"></a>
-# 6 - Análise de Cenários e Análise Estratégica
+# 6. Análise de Cenários e Análise Estratégica
 
 <a id="avaliacao"></a>
-# 7 - Avaliação do plano de negócio
+# 7. Avaliação do plano de negócio
 
 
 _Esse plano de negócio utiliza como guia o [Como Elaborar um Plano de Negócios](http://www.bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/5f6dba19baaf17a98b4763d4327bfb6c/$File/2021.pdf) do SEBRAE._
