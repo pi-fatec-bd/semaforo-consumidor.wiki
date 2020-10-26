@@ -1,3 +1,15 @@
+# 
+<a name="ancora"></a>
+# PLANO DE NEGÓCIOS
+- [1 - Introdução](#introducao)
+- [2 - Analise de Mercado](#analise-mercado)
+- [3 - Plano de Marketing](#plano-marketing)
+- [4 - Plano Operacional](#plano-operacional)
+- [5 - Plano Financeiro](#plano-financeiro)
+- [6 - Análise de Cenários e Análise Estratégica](#analise-estrategica)
+- [7 - Avaliação do Plano de Negócios](#avaliacao)
+
+<a id="introducao"></a>
 # 1 - INTRODUÇÃO 
 ## 1.1 - O CADASTRO MAIS
 O sistema do Cadastro Mais vem para solucionar o problema de crédito, tanto para tomadores quanto para os provedores! Nossa AI analisa o hábito de consumo e sugere, baseado em uma pontuação de 0 a 999, a possibilidade de conceder crédito! O Cadastro Mais ao contrário de outros sistemas, trabalha tanto para reduzir a inadimplência, dando mais segurança para quem vende com nosso sistema de score; quanto para aumentar o consumo e empoderar o consumidor com nossos programas de recuperação de crédito e incentivos ao consumo consciente.
@@ -28,6 +40,7 @@ O Cadastro mais visa se tornar o principal produto de consulta de cadastro posit
 ## 1.2 - ANÁLISE SWOT
 ![Análise SWOT](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/media/An%C3%A1liseSWOT.jpg)
 
+<a id="analise-mercado"></a>
 # 2 - Análise de Mercado
 ## 2.1. Estudo dos clientes
 
@@ -76,6 +89,7 @@ Dentre os concorrentes indiretos temos o Google e o Facebook. Podemos destacar a
 
 ![Tabela de Fornecedores](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/assets/tabela-fornecedores.png)
 
+<a id="plano-marketing"></a>
 # 3. Plano de Marketing
 
 ## 3.1 – Descrição dos principais produtos e serviços
@@ -112,12 +126,16 @@ O produto chegará ao usuário final através de uma lista de e-mails onde ele s
 
 O Cadastro Mais é um produto de consumo exclusivamente digital e pode ser acessado através do endereço ___________.com.br.
 
+<a id="plano-operacional"></a>
 # 4 - Plano operacional
 
+<a id="plano-financeiro"></a>
 # 5 - Plano Financeiro
 
+<a id="analise-estrategica"></a>
 # 6 - Análise de Cenários e Análise Estratégica
 
+<a id="avaliacao"></a>
 # 7 - Avaliação do plano de negócio
 
 
