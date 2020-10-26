@@ -128,6 +128,22 @@ O Cadastro Mais é um produto de consumo exclusivamente digital e pode ser acess
 
 <a id="plano-operacional"></a>
 # 4 - Plano operacional
+## 4.1 – Layout
+
+### 4.1.1 - Tela principal
+![tela-principal](https://i.makeagif.com/media/10-26-2020/md1Mcu.gif)
+
+### 4.1.2 - Cadastro Pessoa Jurídica
+
+### 4.1.3 - E-mail
+
+## 4.2 – Capacidade produtiva/
+comercial/serviços
+
+A capacidade do Cadastro Mais será de até 10 milhões de acessos por mês com a mesma infra-estrutura.
+
+
+
 
 <a id="plano-financeiro"></a>
 # 5 - Plano Financeiro
