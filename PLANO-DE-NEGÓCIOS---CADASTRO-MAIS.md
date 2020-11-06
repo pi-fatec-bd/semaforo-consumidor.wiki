@@ -214,9 +214,30 @@ Lucratividade = _12.115.000,00 / 15.250.000,00_
 
 <a id="analise-estrategica"></a>
 # 6. Análise de Cenários e Análise Estratégica
+## 6.1 Análise de cenários
+
+A lucratividade descrita acima é baseada em um cenário otimista. Mesmo em um cenário pessimista, ainda teriamos um lucro relativamente alto, mantendo o produto viável. Como nossa margem de lucro seria alta num primeiro ano otimista, num ano pessimista ainda estariamos na régua de lucro. O periodo de quarentena trouxe uma grande mudança no cenário, movimentando o acesso online e o comercio digtal. Esse cenário é extremamente benéfico para nosso produto, que se baseia justamente nesse ponto. Como o marketing será totalmente baseado no fluxo digital, esse cenário no qual o tempo atrás de telas é maior beneficia nosso produto e o aumenta o número de possíveis clientes.
+
+## 6.2 Análise Estratégica
+
+Temos como missão tornar o acesso ao crédito mais simples e justo, incentivar o consumo consciente e auxiliar na recuperação de crédito no Brasil. Queremos além disso, incentivar o consumo consciente e empoderar o consumidor.  
+Temos como pontos fortes:  
+* Excelente plataforma tecnológica
+* Tecnologia própria
+* Banco de dados robusto
+* Cadastro compulsório
+* Conhecimento no seguimento  
+
+Utilizar tecnologia própria na plataforma ajuda nosso time de desenvolvimento a realizar correções e melhorias com maior agilidade, sem depender de outras empresas detentoras da tecnologia e garantindo melhor escabilidade e saúde no produto.  
+Nosso banco de dados possui várias tabelas que auxiliam na validação dos dados. Todas as tabelas possuem colunas extremamente importantes para que os dados e informações sejam seguros e confiáveis sempre.  
+O SPC é um birô antigo e conhecido no mercado, sendo referência no setor e utilizado por milhares de empresas e pessoas físicas diariamente. Seu Know How se mantém forte e o conhecimento do negócio unido a um produto poderoso pode gerar muito valor aos clientes.
+O cadastro compulsório se mostra um dos, se não o mais, maiores pontos de força que temos. Todo cidadão com CPF ativo é um cliente em potencial do nosso produto.  
+
+Precisamos então, utilizar de nossas forças somadas a estratégias de marketing agressivo para escalar o produto. O ideal em um primeiro momento é utilizar de redes sociais e anúncios pagos (desde canais já conhecidos, como televisão e rádio, até influenciadores digitais) para tornar o produto conhecido. O cadastro compulsório ajuda bastante o usuário em um primeiro acesso, tendo em vista que em seu primeiro login, já existirão dados de score e compras (exceto se seu CPF tiver sido retirado de nossa base por escolha do usuário). Queremos ajudar os brasileiros que estão no "vermelho" e deixaremos isso claro em nossas campanhas. Esperamos um grande número de usuários nos primeiros meses e precisamos converter eles em clientes recorrentes. Para isso, realizaremos promoções de inauguração e incentivo de acesso, como cupons e crédito inicial. O objetivo desse investimento inicial é fidelizar os clientes e criar um marketing e fluxo orgânico entre clientes e possíveis clientes.  
 
 <a id="avaliacao"></a>
 # 7. Avaliação do plano de negócio
 
+A avaliação do plano de negócio deve ser realizada conforme o produto está em produção. É feito a partir de análises do produto, seja sobre o fluxo de caixa, sobre operação, satisfação do cliente e etc. É importante que o produto siga o plano de negócio e que problemas tenham sido previstos. O plano de negócio deve ser um organismo vivo e ser atualizado sempre que o produto desviar do previsto, seja em melhorias ou correções. O planejamento nunca deve ser deixado de lado e esta seção deve ser atualizada com frequência.
 
 _Esse plano de negócio utiliza como guia o [Como Elaborar um Plano de Negócios](http://www.bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/5f6dba19baaf17a98b4763d4327bfb6c/$File/2021.pdf) do SEBRAE._
