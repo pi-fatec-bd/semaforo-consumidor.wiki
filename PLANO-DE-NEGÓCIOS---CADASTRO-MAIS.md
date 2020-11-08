@@ -12,23 +12,17 @@
 <a id="introducao"></a>
 # 1 - INTRODUÇÃO 
 ## 1.1 - O CADASTRO MAIS
-O sistema do Cadastro Mais vem para solucionar o problema de crédito, tanto para tomadores quanto para os provedores! Nossa AI analisa o hábito de consumo e sugere, baseado em uma pontuação de 0 a 999, a possibilidade de conceder crédito! O Cadastro Mais ao contrário de outros sistemas, trabalha tanto para reduzir a inadimplência, dando mais segurança para quem vende com nosso sistema de score; quanto para aumentar o consumo e empoderar o consumidor com nossos programas de recuperação de crédito e incentivos ao consumo consciente.
+O Semáforo do Consumidor tem como objetivo premiar os consumidores brasileiros com saúde financeira. Com as informações do cadastro positivo podemos avaliar o histórico de pagamentos, recompensar com descontos exclusivos, cashback, crédito, etc aqueles que tem o semáforo verde e auxiliar quem está no amarelo ou vermelho com um dicas, consultorias e cursos personalizados através do diagnóstico do seu cadastro.
 
-O Cadastro Mais tem como foco melhorar a vida dos brasileiros, residentes no Brasil, que de alguma forma buscam, seja adquirir ou recuperar seu crédito no mercado brasileiro. 
-
-Com uma banco de dados sólido e confiável, o Cadastro Mais responde juridicamente à [LEI Nº 12.414, DE 9 DE JUNHO DE 2011](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12414.htm), que regulamenta o cadastro positivo, permitindo que sejam feitas consultas dentro dos padrões da lei e permitindo ao usuário se cadastrar ou descadastrar de acordo com sua vontade.
-
-A estratégia de negócio do Cadastro Mais é de ser um produto B2B (Business to Business) que facilita a relação das empresas com seus clientes pessoas físicas - B2C (Business to Customer), ou seja, uma empresa pessoa jurídica compra o Cadastro Mais e vai ter como benefício se aproximar de clientes pessoas físicas.
-
-O investimento inicial do produto é nulo, uma vez que está sendo desenvolvido em parceria com a FATEC, porém para a implementação em ambiente real apresenta custo de implementação minimizado, uma vez que a base de dados e a infraestrutura já existem, somente sendo necessários custos de desenvolvimento de interface do produto e de marketing.
+A entrega de valor do Semáforo do Consumidor é realizar parcerias com empresas que desejam prospectar bons consumidores de seus produtos de acordo com as preferências e objetivos dos usuários. Assim, aumentando as vendas de nossos parceiros e recompensando os usuários com saúde financeira. 
 
 ### 1.1.1 - MISSÃO
 
-Tornar o acesso ao crédito mais simples e justo, incentivar o consumo consciente e auxiliar na recuperação de crédito no Brasil.
+Educar financeiramente o consumidor através de reforços positivos e recompensas de acordo com sua saúde financeira, assim auxiliar o brasileiro a conquistar seus sonhos.
 
 ### 1.1.2 - VISÃO
 
-O Cadastro mais visa se tornar o principal produto de consulta de cadastro positivo do brasil até o final 2022.
+O Semáforo do Consumidor mais visa se tornar o principal produto de consulta de cadastro positivo do brasil até o final 2022.
 
 ### 1.1.3 - VALORES
 
@@ -39,6 +33,8 @@ O Cadastro mais visa se tornar o principal produto de consulta de cadastro posit
 
 ## 1.2 - ANÁLISE SWOT
 ![Análise SWOT](https://github.com/pi-fatec-bd/cadastro-mais/blob/master/media/An%C3%A1liseSWOT.jpg)
+
+## 1.3 – Produtos/Features
 
 <a id="analise-mercado"></a>
 # 2 - Análise de Mercado
