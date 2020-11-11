@@ -216,7 +216,7 @@ A lucratividade descrita acima é baseada em um cenário otimista. Mesmo em um c
 
 ## 6.2 Análise Estratégica
 
-Temos como missão tornar o acesso ao crédito mais simples e justo, incentivar o consumo consciente e auxiliar na recuperação de crédito no Brasil. Queremos além disso, incentivar o consumo consciente e empoderar o consumidor.  
+Temos como missão tornar o acesso ao crédito mais simples e justo, incentivar o consumo consciente e auxiliar na recuperação de crédito no Brasil. Queremos além disso, empoderar o consumidor.  
 Temos como pontos fortes:  
 * Excelente plataforma tecnológica
 * Tecnologia própria
