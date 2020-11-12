@@ -10,6 +10,8 @@ Acompanhe pelos _links_:
 
 > [Personas](https://github.com/pi-fatec-bd/semaforo-consumidor/wiki/PERSONAS)
 
+> [O que é o Score](https://github.com/pi-fatec-bd/semaforo-consumidor/wiki/SCORE)
+
 > [Regras Criação de APIs REST](https://github.com/pi-fatec-bd/semaforo-consumidor/wiki/REGRAS-DE-CRIA%C3%87%C3%83O-DE-APIs-REST)
 
 > [Setup do Projeto](https://github.com/pi-fatec-bd/semaforo-consumidor/wiki/SETUP)
